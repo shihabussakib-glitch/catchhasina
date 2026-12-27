@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#102d27"><meta name="description" content="A fictional political-satire arcade chase game.">
+<title>Catch Hasina — The Great Border Chase</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">CH</span><span>CATCH HASINA<small>THE GREAT BORDER CHASE</small></span></a><div class="top-stats"><span>LEVEL <b id="level">1</b></span><span>COINS <b id="coins">0</b></span><span>BEST <b id="best">0</b></span></div><button class="icon-btn" id="pauseBtn" aria-label="Pause game" title="Pause">Ⅱ</button></header>
+<main class="shell"><section class="game-frame" aria-label="Game area"><canvas id="game" width="960" height="600" aria-label="Game. Use arrow keys or WASD to move."></canvas>
+<div class="hud"><div class="hud-left"><span class="pill" id="missionLabel">MISSION 01</span><span class="pill timer" id="timer">01:30</span></div><div class="hud-right"><span class="pill" id="objective">Find the target</span><span class="pill" id="score">SCORE 0000</span></div></div>
+<div class="overlay" id="overlay"><div class="modal"><div class="eyebrow">A FICTIONAL ARCADE ADVENTURE</div><h1 id="overlayTitle">THE GREAT<br><em>BORDER CHASE</em></h1><p id="overlayText">A cheeky, fictional chase through a colorful cartoon landscape. Find the target, make the capture, then escort them to the checkpoint.</p><button class="primary-btn" id="startBtn">START GAME <span>→</span></button><div class="instructions"><span>MOVE <b>WASD / ARROWS</b></span><span>SPRINT <b>SHIFT</b></span><span>CAPTURE <b>SPACE</b></span><span>PAUSE <b>ESC</b></span></div><p class="fineprint">Political satire. All scenes and events are fictional.</p></div></div>
+</section>
+<div class="mobile-controls"><div class="dpad" id="dpad" aria-label="Movement joystick"><div class="knob" id="knob"></div></div><div class="action-controls"><button id="sprintTouch">SPRINT</button><button id="captureTouch" class="capture">CAPTURE</button></div></div>
+<section class="below"><div><b id="statusLine">Ready when you are.</b><span> · Keep moving and watch the timer.</span></div><button class="sound-btn" id="soundBtn" aria-pressed="false">SOUND: OFF</button></section>
+</main>
+<footer><span>© Catch Hasina · Fictional satire</span><span><a href="about.html">About</a> · <a href="privacy.html">Privacy</a> · <a href="help.html">How to play</a></span></footer>
+<script src="game.js" defer></script>
+</body></html>
